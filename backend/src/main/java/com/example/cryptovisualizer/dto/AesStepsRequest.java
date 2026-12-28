@@ -1,3 +1,3 @@
 package com.example.cryptovisualizer.dto;
 
-public  AesStepsRequest(String plaintext, String key) {}
+public record AesStepsRequest(String plaintext, String key) {}

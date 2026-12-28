@@ -2,7 +2,7 @@ package com.example.cryptovisualizer.dto;
 
 import java.util.List;
 
-public AesStepDto(
+public record AesStepDto(
     int step,
     int round,
     String operation,

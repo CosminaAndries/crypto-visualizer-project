@@ -1,13 +1,15 @@
 package com.example.cryptovisualizer.controller;
 
-import com.example.cryptovisualizer.dto.AesStepDto;
+
 import com.example.cryptovisualizer.dto.AesStepsResponse;
+import com.example.cryptovisualizer.dto.AesStepsRequest;
 import com.example.cryptovisualizer.service.AesStepService;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/aes")
-@CrossOrigin(origins = "*")
+@CrossOrigin(origins = { "http://localhost:5173", "http://localhost:3000" })
 public class AesStepController {
 
     private final AesStepService aesStepService;
@@ -17,7 +19,8 @@ public class AesStepController {
     }
 
     @PostMapping("/steps")
-    public AesStepsResponse generateSteps(@RequestBody AesStepsRequest request) {
-        return aesStepService.computeSteps(request.plaintext(), request.key());
+    public ResponseEntity<AesStepsResponse> computeSteps(@RequestBody AesStepsRequest request) {
+        AesStepsResponse response = aesStepService.computeSteps(request.plaintext(), request.key());
+        return ResponseEntity.ok(response);
     }
 }

@@ -1,4 +1,8 @@
 package com.example.cryptovisualizer.dto;
 
-public record EccUiDto() {
-}
+public record EccStepUiDto(
+        String title,
+        String note,
+        String formula,
+        String why
+) {}

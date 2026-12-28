@@ -1,7 +1,7 @@
 package com.example.cryptovisualizer.dto;
 import java.util.List;
 
-public  AesStepsResponse(
+public record AesStepsResponse(
     String paddedInputHex,
     String keyHex,
     String ciphertextHex,
