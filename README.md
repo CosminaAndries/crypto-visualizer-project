@@ -1,6 +1,6 @@
-# Crypto Visualizer (AES-128 Step-by-Step)
+# Crypto Visualizer 
 
-Proiect educațional cu **Spring Boot (Java)** pe backend și **React (Vite)** pe frontend, conceput într-un stil editorial/caiet de notițe pentru vizualizarea pas cu pas a algoritmului AES-128.
+Proiect educațional cu **Spring Boot (Java)** pe backend și **React (Vite)** pe frontend, conceput într-un stil editorial/caiet de notițe pentru vizualizarea pas cu pas a algoritmului AES-128, CHACHA-20, Diffie-Hellman,etc.
 
 ## Structura proiectului
 
